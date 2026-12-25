@@ -116,7 +116,5 @@ Ecommerce-Sales-Customer-Insights/
 
 B.Tech – Computer Science and Systems Engineering
 
-
 ## Power BI Dashboard Preview
-
-![E-Commerce Sales and Customer Insights Dashboard](dashboard/dashboard-preview.webp)
+![E-Commerce Sales and Customer Insights Dashboard](dashboard/dashboard-preview.webp.png)
